@@ -32,7 +32,7 @@
       "dotnetRuntimeVersions": "9.0",
       "aspNetCoreRuntimeVersions": "9.0"
     },
-    "ghcr.io/devcontainers/features/node:1": {
+    "ghcr.io/devcontainers/features/node:2": {
       "version": "latest"
     }
   },
